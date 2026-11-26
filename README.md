@@ -174,3 +174,16 @@ License
     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
     See the License for the specific language governing permissions and
     limitations under the License.
+
+<!-- station-x-repository-guide:start -->
+
+## Guía de esta copia
+
+### Archivos principales
+[Dockerfile](./Dockerfile) declara la imagen y sus dependencias. [ydocker](./ydocker) es el script de entrada para ejecutar el entorno. [LICENSE](./LICENSE) conserva la licencia del proyecto.
+### Preparación
+Consulta las instrucciones para tu plataforma y revisa los volúmenes y opciones que usa el script antes de ejecutarlo. Valida sintaxis con `bash -n ydocker` y prueba con un directorio de trabajo desechable.
+### Verificación
+Confirma que el contenedor arranque, que el usuario y los permisos de los archivos sean los esperados y que los recursos montados correspondan al proyecto de prueba.
+
+<!-- station-x-repository-guide:end -->
